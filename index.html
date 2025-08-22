@@ -27,6 +27,7 @@
 <body>
     <p id="parrafo">Pulsa en el boton para cambiar el texto</p><br>
     <button id="boton">Cambia el texto pulsando aqui</button>
+    
 
 <script>
     document.addEventListener("DOMContentLoaded", function (){
@@ -34,7 +35,9 @@
         let parrafo = document.getElementById("parrafo")
 
         boton.addEventListener("click" , function(){
-            return parrafo.innerHTML= "Se cambio el texto"
+            let opcionesFrases = ["frase uno","frase dos","frase tres"]
+            let choose = opcionesFrases[Math.floor(Math.random()*opcionesFrases.length)] 
+            return parrafo.innerHTML= `${choose}`
         })
     })
 
